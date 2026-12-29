@@ -1,0 +1,10 @@
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: hookrelay
+      MYSQL_USER: hook
+      MYSQL_PASSWORD: $absent21
+      MYSQL_ROOT_PASSWORD: $absent21
+    ports:
+      - "3307:3306"
