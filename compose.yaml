@@ -4,7 +4,7 @@ services:
     environment:
       MYSQL_DATABASE: hookrelay
       MYSQL_USER: hook
-      MYSQL_PASSWORD: $absent21
-      MYSQL_ROOT_PASSWORD: $absent21
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
     ports:
       - "3307:3306"
